@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b1a">
+<meta name="description" content="Explore events, discover ideas, and experience innovation at the College TechFest.">
+<title>TECHNOVA — College TechFest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090b1a;--panel:#151933;--text:#f7f7ff;--muted:#a6abc6;--purple:#9b7bff;--cyan:#56e5e6;--pink:#ff70bd;--line:rgba(255,255,255,.11);--max:1160px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:"DM Sans",sans-serif;color:var(--text);background:radial-gradient(ellipse at 78% 8%,rgba(105,73,210,.22),transparent 32%),radial-gradient(ellipse at 12% 30%,rgba(35,195,204,.10),transparent 28%),var(--bg);line-height:1.6;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.22;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.container{width:min(var(--max),calc(100% - 48px));margin:auto}.gradient-text{background:linear-gradient(100deg,#fff 8%,#b8a3ff 48%,#65eff0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:.76rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:1px;background:currentColor}
+.section{padding:100px 0}.section-heading{max-width:650px;margin-bottom:40px}.section-heading h2,.about-content h2,.cta-panel h2{font:700 clamp(2rem,4vw,3.25rem)/1.1 "Space Grotesk",sans-serif;letter-spacing:-.045em;margin:15px 0}.section-heading p,.about-content>p,.cta-panel p{color:var(--muted)}
+.navbar{position:fixed;z-index:50;top:0;left:0;right:0;border-bottom:1px solid transparent;transition:.25s}.navbar.scrolled{background:rgba(9,11,26,.88);backdrop-filter:blur(18px);border-color:var(--line)}.nav-inner{height:78px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font:700 1.15rem "Space Grotesk",sans-serif;letter-spacing:.04em}.brand-mark{width:37px;height:37px;border-radius:12px;display:grid;place-items:center;color:#080a18;font-weight:900;background:linear-gradient(135deg,var(--cyan),#9a7bff 75%);box-shadow:0 0 28px rgba(86,229,230,.22)}
+.nav-links{display:flex;align-items:center;gap:30px;color:#c2c5dc;font-size:.9rem}.nav-links a:hover,.socials a:hover{color:var(--cyan)}.nav-cta,.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;border:0;border-radius:999px;padding:13px 21px;font-weight:800;font-size:.9rem;transition:transform .2s,box-shadow .2s}.nav-cta,.btn-primary{color:#080a18;background:linear-gradient(110deg,var(--cyan),#a9a0ff);box-shadow:0 9px 30px rgba(91,206,224,.18)}.nav-cta:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(120,116,255,.25)}.btn-secondary{color:#f2f1ff;background:rgba(255,255,255,.055);border:1px solid var(--line)}.menu-toggle{display:none;border:1px solid var(--line);background:var(--panel);color:white;width:42px;height:42px;border-radius:12px}
+.hero{min-height:740px;padding:150px 0 85px;display:flex;align-items:center}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px}.pill{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid rgba(86,229,230,.22);border-radius:99px;color:#c5fbfa;background:rgba(86,229,230,.07);font-size:.78rem;font-weight:700}.live-dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+.hero h1{font:700 clamp(3.5rem,7.5vw,6.6rem)/.93 "Space Grotesk",sans-serif;letter-spacing:-.075em;margin:25px 0 23px}.outline{color:transparent;-webkit-text-stroke:1.5px rgba(222,220,255,.8)}.hero-copy{max-width:560px;color:var(--muted);font-size:1.08rem}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:40px}.meta-item{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:.82rem}.meta-icon{display:grid;place-items:center;width:35px;height:35px;border-radius:11px;background:rgba(255,255,255,.07);color:var(--cyan)}
+.hero-art{position:relative;min-height:450px;display:grid;place-items:center}.orb{width:min(380px,82vw);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 28%,#a9f8f0 0,#7e7af4 19%,#34265f 47%,#11142c 70%);box-shadow:0 0 80px rgba(130,103,255,.27),inset -25px -25px 55px rgba(0,0,0,.55);animation:float 7s ease-in-out infinite}.orb:before,.orb:after{content:"";position:absolute;inset:-12%;border:1px solid rgba(135,224,255,.45);border-radius:50%;transform:rotate(-24deg) scaleY(.34)}.orb:after{inset:-22%;transform:rotate(58deg) scaleY(.31);border-color:rgba(255,112,189,.48)}.orb-core{position:absolute;inset:28%;border-radius:50%;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.9),rgba(154,123,255,.2) 35%,transparent 70%);filter:blur(3px)}@keyframes float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-16px) rotate(4deg)}}
+.orbit-label{position:absolute;padding:10px 14px;border:1px solid var(--line);border-radius:13px;background:rgba(14,17,39,.82);backdrop-filter:blur(12px);color:#e8e8ff;font-size:.78rem;font-weight:700;box-shadow:0 12px 35px rgba(0,0,0,.25)}.orbit-label.one{top:45px;right:0}.orbit-label.two{bottom:65px;left:0}.orbit-label.three{bottom:5px;right:20px}
+.stats-wrap{border-block:1px solid var(--line);background:rgba(255,255,255,.018)}.stats{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:26px 18px;text-align:center;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font:700 2rem "Space Grotesk",sans-serif}.stat span{color:var(--muted);font-size:.82rem}
+.event-toolbar{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:-8px 0 25px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter-btn{padding:8px 15px;border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--muted);font-size:.82rem}.filter-btn.active,.filter-btn:hover{color:#0b0d1b;background:var(--cyan);border-color:var(--cyan)}.event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.event-card{position:relative;overflow:hidden;min-height:270px;padding:25px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(26,30,62,.9),rgba(14,17,37,.92));transition:.25s}.event-card:hover{transform:translateY(-7px);border-color:rgba(86,229,230,.45)}.event-card:after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;right:-70px;top:-75px;background:var(--glow,rgba(155,123,255,.22));filter:blur(5px)}.event-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}.event-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:1.35rem;background:rgba(255,255,255,.08)}.tag{color:#bfc4df;font-size:.72rem;border:1px solid var(--line);padding:5px 10px;border-radius:99px}.event-card h3{font:700 1.35rem "Space Grotesk",sans-serif;margin:25px 0 8px;position:relative;z-index:1}.event-card p{color:var(--muted);font-size:.88rem;min-height:52px;position:relative;z-index:1}.event-link{display:inline-flex;gap:8px;margin-top:18px;color:var(--cyan);font-size:.84rem;font-weight:800;position:relative;z-index:1}.event-card[hidden]{display:none}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:65px;align-items:center}.about-visual{min-height:370px;border:1px solid var(--line);border-radius:28px;overflow:hidden;position:relative;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,rgba(155,123,255,.28),transparent 45%),linear-gradient(135deg,#171b3c,#0d1025)}.about-visual:before,.about-visual:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(86,229,230,.35);border-radius:50%;transform:rotateX(65deg) rotate(-25deg)}.about-visual:after{width:300px;height:300px;border-color:rgba(255,112,189,.28);transform:rotateX(65deg) rotate(38deg)}.about-symbol{z-index:1;font:700 6rem "Space Grotesk",sans-serif;color:transparent;-webkit-text-stroke:2px #d8d0ff;text-shadow:0 0 35px rgba(155,123,255,.5)}.about-content h2{margin:14px 0 20px}.about-content>p{margin-bottom:25px}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:17px}.feature{display:flex;gap:11px;color:#e7e8f8;font-size:.9rem}.check{flex:0 0 23px;height:23px;border-radius:8px;display:grid;place-items:center;color:var(--cyan);background:rgba(86,229,230,.12)}
+.schedule-list{border:1px solid var(--line);border-radius:22px;overflow:hidden}.schedule-row{display:grid;grid-template-columns:135px 1fr 170px;gap:20px;align-items:center;padding:21px 25px;background:rgba(255,255,255,.025);border-bottom:1px solid var(--line)}.schedule-row:last-child{border:0}.schedule-time{color:var(--cyan);font:700 .9rem "Space Grotesk",sans-serif}.schedule-info strong{display:block;font:600 1.05rem "Space Grotesk",sans-serif}.schedule-info span,.schedule-place{color:var(--muted);font-size:.83rem}.schedule-place{text-align:right}
+.cta-panel{padding:58px;border:1px solid rgba(155,123,255,.3);border-radius:30px;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(155,123,255,.23),transparent 55%),linear-gradient(135deg,rgba(25,29,62,.95),rgba(14,17,37,.95))}.cta-panel h2{max-width:700px;margin:13px auto}.cta-panel p{max-width:560px;margin:0 auto 25px}footer{padding:35px 0;border-top:1px solid var(--line)}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--muted);font-size:.82rem}.socials{display:flex;gap:17px}
+.modal-backdrop{position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:20px;background:rgba(3,5,15,.78);backdrop-filter:blur(9px)}.modal-backdrop.open{display:grid}.modal{width:min(480px,100%);padding:30px;border-radius:24px;border:1px solid var(--line);background:#141832;box-shadow:0 25px 80px rgba(0,0,0,.5);position:relative}.modal h3{font:700 1.7rem "Space Grotesk",sans-serif;margin-bottom:7px}.modal p{color:var(--muted);font-size:.9rem;margin-bottom:20px}.modal label{display:block;font-size:.82rem;color:#d8daf0;margin:13px 0 6px}.modal input,.modal select{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:11px;background:#0c1025;color:white;outline:none}.modal input:focus,.modal select:focus{border-color:var(--cyan)}.modal .btn{width:100%;margin-top:20px}.modal-close{position:absolute;top:15px;right:17px;border:0;background:none;color:var(--muted);font-size:1.5rem}.form-note{margin-top:12px;color:var(--muted);font-size:.75rem}.toast{position:fixed;z-index:120;bottom:24px;left:50%;transform:translate(-50%,20px);background:#d9fffa;color:#07121a;padding:12px 18px;border-radius:12px;font-weight:700;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:135px}.hero-art{min-height:380px}.orb{width:310px}.about-grid{grid-template-columns:1fr;gap:35px}.about-visual{min-height:300px}.event-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.container{width:min(100% - 34px,var(--max))}.nav-inner{height:68px}.menu-toggle{display:grid;place-items:center}.nav-cta{display:none}.nav-links{display:none;position:absolute;top:68px;left:17px;right:17px;padding:20px;border:1px solid var(--line);border-radius:17px;background:rgba(13,16,37,.98);flex-direction:column;align-items:stretch;gap:17px}.nav-links.open{display:flex}.hero{min-height:auto;padding:120px 0 60px}.hero h1{font-size:clamp(3.2rem,17vw,5rem)}.hero-art{min-height:310px}.orb{width:240px}.orbit-label.one{right:-3px;top:25px}.orbit-label.two{left:-3px;bottom:40px}.orbit-label.three{right:0;bottom:0}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.section{padding:72px 0}.event-grid{grid-template-columns:1fr}.event-toolbar{align-items:flex-start;flex-direction:column}.feature-list{grid-template-columns:1fr}.schedule-row{grid-template-columns:1fr;gap:5px;padding:18px}.schedule-place{text-align:left}.cta-panel{padding:38px 22px}.footer-inner{flex-direction:column;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="navbar" id="navbar"><div class="container nav-inner">
+  <a class="brand" href="#home"><span class="brand-mark">T</span><span>TECH<span class="gradient-text">NOVA</span></span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#events">Events</a><a href="#schedule">Schedule</a><a href="#contact">Contact</a></nav>
+  <a class="nav-cta" href="#events">Explore Events ↗</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div>
+    <div class="pill"><span class="live-dot"></span> THE NEXT WAVE OF INNOVATION</div>
+    <h1>CREATE.<br><span class="outline">CONNECT.</span><br><span class="gradient-text">CONQUER.</span></h1>
+    <p class="hero-copy">Ideas become innovations. Curiosity becomes creation. Step into a world of technology, creativity, and competition at our college TechFest.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#events">Explore Events ↗</a><a class="btn btn-secondary" href="#about">Discover the Fest ↓</a></div>
+    <div class="hero-meta">
+      <div class="meta-item"><span class="meta-icon">⌖</span><span>College Campus<br><strong>India</strong></span></div>
+      <div class="meta-item"><span class="meta-icon">◷</span><span>Fest dates<br><strong>Coming Soon</strong></span></div>
+      <div class="meta-item"><span class="meta-icon">✦</span><span>Entry<br><strong>Open to Innovators</strong></span></div>
+    </div>
+  </div>
+  <div class="hero-art" aria-label="Abstract glowing technology orb"><div class="orb"><div class="orb-core"></div></div><div class="orbit-label one">✦ Think Beyond</div><div class="orbit-label two">⌘ Build What's Next</div><div class="orbit-label three">◎ Make It Happen</div></div>
+</div></section>
+
+<div class="stats-wrap"><div class="container stats">
+  <div class="stat"><strong>01</strong><span>One unforgettable fest</span></div><div class="stat"><strong>∞</strong><span>Ideas to explore</span></div><div class="stat"><strong>03+</strong><span>Event categories</span></div><div class="stat"><strong>YOU</strong><span>Are the future</span></div>
+</div></div>
+
+<section class="section" id="events"><div class="container">
+  <div class="section-heading"><span class="eyebrow">Find your challenge</span><h2>Explore the <span class="gradient-text">events.</span></h2><p>From code battles to creative showcases, find the arena where your talent shines. These are sample event cards—replace them with your actual fest events.</p></div>
+  <div class="event-toolbar"><div class="filters" role="group" aria-label="Filter events"><button class="filter-btn active" data-filter="all">All Events</button><button class="filter-btn" data-filter="technical">Technical</button><button class="filter-btn" data-filter="creative">Creative</button><button class="filter-btn" data-filter="gaming">Gaming</button></div><span id="eventCount" style="color:var(--muted);font-size:.82rem">6 events to explore</span></div>
+  <div class="event-grid" id="eventGrid">
+    <article class="event-card" data-category="technical" style="--glow:rgba(86,229,230,.22)"><div class="event-top"><span class="event-icon">⌘</span><span class="tag">TECHNICAL</span></div><h3>Code Clash</h3><p>Race against the clock, solve challenging problems, and prove your coding skills.</p><a class="event-link" href="#contact">Explore event ↗</a></article>
+    <article class="event-card" data-category="technical" style="--glow:rgba(155,123,255,.24)"><div class="event-top"><span class="event-icon">🤖</span><span class="tag">TECHNICAL</span></div><h3>Robo Rumble</h3><p>Design, build, and bring your robotic ideas to life in an exciting challenge.</p><a class="event-link" href="#contact">Explore event ↗</a></article>
+    <article class="event-card" data-category="creative" style="--glow:rgba(255,112,189,.2)"><div class="event-top"><span class="event-icon">✳</span><span class="tag">CREATIVE</span></div><h3>Pixel Perfect</h3><p>Showcase your imagination through UI design, posters, and digital creativity.</p><a class="event-link" href="#contact">Explore event ↗</a></article>
+    <article class="event-card" data-category="gaming" style="--glow:rgba(255,185,91,.2)"><div class="event-top"><span class="event-icon">🎮</span><span class="tag">GAMING</span></div><h3>Game On</h3><p>Bring your strategy, teamwork, and competitive spirit to the gaming arena.</p><a class="event-link" href="#contact">Explore event ↗</a></article>
+    <article class="event-card" data-category="technical" style="--glow:rgba(86,229,230,.18)"><div class="event-top"><span class="event-icon">◈</span><span class="tag">TECHNICAL</span></div><h3>Tech Quiz</h3><p>Put your knowledge of science, technology, and innovation to the test.</p><a class="event-link" href="#contact">Explore event ↗</a></article>
+    <article class="event-card" data-category="creative" style="--glow:rgba(255,112,189,.2)"><div class="event-top"><span class="event-icon">◎</span><span class="tag">CREATIVE</span></div><h3>Reel It In</h3><p>Tell a compelling story and capture the energy of the fest in a short video.</p><a class="event-link" href="#contact">Explore event ↗</a></article>
+  </div>
+</div></section>
+
+<section class="section" id="about" style="padding-top:25px"><div class="container about-grid">
+  <div class="about-visual"><div class="about-symbol">TN.</div></div>
+  <div class="about-content"><span class="eyebrow">More than an event</span><h2>A space for the <span class="gradient-text">curious minds.</span></h2><p>TECHNOVA brings students together to experiment, collaborate, compete, and learn. Whether you're a developer, designer, gamer, or curious explorer, there's a place for you here.</p>
+    <div class="feature-list"><div class="feature"><span class="check">✓</span><span>Hands-on challenges</span></div><div class="feature"><span class="check">✓</span><span>Creative collaboration</span></div><div class="feature"><span class="check">✓</span><span>Learn from peers</span></div><div class="feature"><span class="check">✓</span><span>Celebrate new ideas</span></div></div>
+  </div>
+</div></section>
+
+<section class="section" id="schedule"><div class="container">
+  <div class="section-heading"><span class="eyebrow">Plan your experience</span><h2>The <span class="gradient-text">fest schedule.</span></h2><p>A sample schedule layout. Update the timings, venues, and sessions when the official program is finalized.</p></div>
+  <div class="schedule-list">
+    <div class="schedule-row"><div class="schedule-time">09:00 AM</div><div class="schedule-info"><strong>Opening Ceremony</strong><span>Welcome address and fest kickoff</span></div><div class="schedule-place">Main Auditorium</div></div>
+    <div class="schedule-row"><div class="schedule-time">10:30 AM</div><div class="schedule-info"><strong>Technical Events</strong><span>Competitions, workshops, and challenges</span></div><div class="schedule-place">Labs & Blocks</div></div>
+    <div class="schedule-row"><div class="schedule-time">01:00 PM</div><div class="schedule-info"><strong>Networking Break</strong><span>Connect, recharge, and explore</span></div><div class="schedule-place">Food Court</div></div>
+    <div class="schedule-row"><div class="schedule-time">03:00 PM</div><div class="schedule-info"><strong>Finals & Showcase</strong><span>Final rounds and project presentations</span></div><div class="schedule-place">Innovation Hub</div></div>
+    <div class="schedule-row"><div class="schedule-time">05:00 PM</div><div class="schedule-info"><strong>Closing Ceremony</strong><span>Prize distribution and celebrations</span></div><div class="schedule-place">Main Stage</div></div>
+  </div>
+</div></section>
+
+<section class="section" id="contact" style="padding-top:15px"><div class="container"><div class="cta-panel">
+  <span class="eyebrow">Your moment starts here</span><h2>Got an idea? <span class="gradient-text">Bring it to life.</span></h2><p>Be part of the energy, meet your people, and make something unforgettable. Registration details will be announced soon.</p>
+  <button class="btn btn-primary" id="registerBtn">Get Registration Updates ↗</button>
+</div></div></section>
+</main>
+
+<footer><div class="container footer-inner">
+  <a class="brand" href="#home"><span class="brand-mark">T</span><span>TECH<span class="gradient-text">NOVA</span></span></a>
+  <span>© <span id="year"></span> College TechFest. Built by students, for students.</span>
+  <div class="socials"><a href="#contact">Instagram</a><a href="#contact">LinkedIn</a><a href="mailto:techfest@example.com">Email</a></div>
+</div></footer>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal">
+  <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button><h3 id="modalTitle">Stay in the loop.</h3><p>Leave your details and our team can share registration updates when they are available.</p>
+  <form id="updatesForm"><label for="visitorName">Your name</label><input id="visitorName" name="name" type="text" placeholder="Enter your name" required>
+    <label for="visitorEmail">Email address</label><input id="visitorEmail" name="email" type="email" placeholder="you@example.com" required>
+    <label for="visitorInterest">Interested in</label><select id="visitorInterest" name="interest"><option>All events</option><option>Technical events</option><option>Creative events</option><option>Gaming events</option></select>
+    <button class="btn btn-primary" type="submit">Submit interest ↗</button><div class="form-note">Demo form only — connect it to your backend/API to collect registrations.</div>
+  </form>
+</div></div>
+<div class="toast" id="toast" role="status">Thanks! The demo form was submitted.</div>
+
+<script>
+const navbar=document.getElementById('navbar'),menuToggle=document.getElementById('menuToggle'),navLinks=document.getElementById('navLinks'),modalBackdrop=document.getElementById('modalBackdrop'),toast=document.getElementById('toast');
+window.addEventListener('scroll',()=>navbar.classList.toggle('scrolled',window.scrollY>20));
+menuToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.textContent=open?'×':'☰'});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');menuToggle.textContent='☰'}));
+document.querySelectorAll('.filter-btn').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const filter=btn.dataset.filter;let count=0;document.querySelectorAll('.event-card').forEach(card=>{const show=filter==='all'||card.dataset.category===filter;card.hidden=!show;if(show)count++});document.getElementById('eventCount').textContent=`${count} event${count===1?'':'s'} to explore`}));
+function openModal(){modalBackdrop.classList.add('open');document.getElementById('visitorName').focus()}function closeModal(){modalBackdrop.classList.remove('open')}
+document.getElementById('registerBtn').addEventListener('click',openModal);document.getElementById('modalClose').addEventListener('click',closeModal);modalBackdrop.addEventListener('click',e=>{if(e.target===modalBackdrop)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+document.getElementById('updatesForm').addEventListener('submit',e=>{e.preventDefault();closeModal();e.target.reset();toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),3000)});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
